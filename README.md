@@ -7,7 +7,7 @@ Turn a photo into a glowing arcade screen, a worn VHS recording or a four-color 
 </p>
 
 <p align="center"><strong>Android · Tested with Hórus Design beta 201</strong><br>
-<a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.201">Get Hórus Design</a> · <a href="https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT-Preview.html">Compare all 50 presets</a> · <a href="LEIA-ME.md">Português</a></p>
+<a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.202">Get Hórus Design</a> · <a href="https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT-Preview.html">Compare all 50 presets</a> · <a href="LEIA-ME.md">Português</a></p>
 
 | [![Original](images/original.png)](images/original.png) | [![CRT tube · Arcade 90](images/arcade-90.png)](images/arcade-90.png) | [![Analog signal · Tracking](images/tracking.png)](images/tracking.png) |
 | :---: | :---: | :---: |
@@ -19,9 +19,19 @@ Turn a photo into a glowing arcade screen, a worn VHS recording or a four-color 
 
 Hórus rendered these examples from the same photo. Select an image to view it at full size. To try the before-and-after slider, download the [offline preview](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT-Preview.html) and open it in your browser.
 
+## The same presets on a poster
+
+| [![Fósforo CRT · Original · poster](images/examples/poster-00.png)](images/examples/poster-00.png) | [![Fósforo CRT · Arcade 90 · poster](images/examples/poster-01.png)](images/examples/poster-01.png) | [![Fósforo CRT · Sonar · poster](images/examples/poster-21.png)](images/examples/poster-21.png) | [![Fósforo CRT · Pocket 89 · poster](images/examples/poster-41.png)](images/examples/poster-41.png) |
+| :---: | :---: | :---: | :---: |
+| **Original** | **Arcade 90** | **Sonar** | **Pocket 89** |
+
+Follow the sun across three displays. Arcade 90 adds a tube pattern, Sonar isolates edges and Pocket 89 reduces the scene to a handheld palette.
+
+**[Browse all 100 results side by side](GALLERY.md)** · [Download the interactive preview](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT-Preview.html)
+
 ## Install
 
-1. Open [Hórus Design](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.201) on Android and download [Fosforo-CRT.horusaddon](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT.horusaddon).
+1. Open [Hórus Design](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.202) on Android and download [Fosforo-CRT.horusaddon](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT.horusaddon).
 2. In **Settings → Addons → Install addon**, choose the file and review the permission to edit the project.
 3. Open an image and go to **Filters → Fósforo CRT**. On a phone, swipe along the row to reach LCD. On desktop, use the category selector.
 4. Pick a preset, pinch to inspect the details and adjust the controls. Use the global opacity slider to mix the effect with your original.
