@@ -1,8 +1,8 @@
 <a id="top"></a>
 
-# Fósforo CRT · Galeria
+# Signal Surge CRT · Galeria
 
-[Apresentação](LEIA-ME.md) · [English](GALLERY.md) · [Baixar addon](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT.horusaddon)
+[Apresentação](LEIA-ME.md) · [English](GALLERY.md) · [Baixar addon](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.1/Signal-Surge-CRT.horusaddon)
 
 O Hórus renderizou cada exemplo abaixo. Abra as imagens em tamanho real para conferir os reflexos e as bordas. A primeira linha mostra os originais.
 

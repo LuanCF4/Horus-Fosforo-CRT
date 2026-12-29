@@ -1,8 +1,8 @@
 <a id="top"></a>
 
-# Fósforo CRT · Gallery
+# Signal Surge CRT · Gallery
 
-[Overview](README.md) · [Português](GALERIA.md) · [Download addon](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT.horusaddon)
+[Overview](README.md) · [Português](GALERIA.md) · [Download addon](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.1/Signal-Surge-CRT.horusaddon)
 
 Hórus rendered every example below. Open any image at full size to check highlights and fine edges. The first row shows the input.
 
